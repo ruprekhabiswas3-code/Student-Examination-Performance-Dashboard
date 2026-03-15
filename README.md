@@ -1,4 +1,4 @@
-# Student Examination Data Analysis Dashboard
+# Student Examination Performance Analysis Dashboard 
 
 ## Project Overview
 This project focuses on analyzing student examination data using Microsoft Power BI Desktop. The objective of the project is to explore trends in student registrations, exam participation, and performance across different regions and financial years.
